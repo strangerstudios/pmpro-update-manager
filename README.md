@@ -12,18 +12,18 @@ This plugin manage all Paid Memberships Pro ecosystem plugins downloads and upda
 ## Installation ##
 For detailed installation steps, visit the [documentation](https://www.paidmembershipspro.com/add-ons/update-manager) page.
 
-1. Download the current development ZIP file directly: `https://github.com/strangerstudios/pmpro-udate-manager/archive/dev.zip`
+1. Download the current development ZIP file directly: `https://github.com/strangerstudios/pmpro-update-manager/archive/dev.zip`
 
 **Please ensure that once installing this version of the plugin to remove `-dev` from the plugin's folder name.**
 
 ## Bugs ##
-If you find an issue/bug, let us know by [creating a detailed GitHub issue](https://github.com/strangerstudios/pmpro-update-managers/issues/new).
+If you find an issue/bug, let us know by [creating a detailed GitHub issue](https://github.com/strangerstudios/pmpro-update-manager/issues/new).
 
 ## Support ##
 This is a developer's portal for Paid Memberships Pro - Update Manager. We do not offer support on this channel. **Any support related questions should be directed to [paidmembershipspro.com/support](https://www.paidmembershipspro.com/support).**
 
-## Contributing to Paid Memberships Pro - Update MAnager ##
-We encourage and welcome any contribution to Paid Memberships Pro - Update Manager. Please read the [guidelines for contributing](https://github.com/strangerstudios/paid-memberships-pro/blob/dev/.github/CONTRIBUTING.md) to this repository.
+## Contributing to Paid Memberships Pro - Update Manager ##
+We encourage and welcome any contribution to Paid Memberships Pro - Update Manager. Please read the [guidelines for contributing](https://github.com/strangerstudios/pmpro-update-manager/blob/dev/.github/CONTRIBUTING.md) to this repository.
 
 There are various **ways to the help development** of Paid Memberships Pro - Update Manager:
 
